@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, Float, ForeignKey
+from sqlalchemy import Column, Integer, String, Float, ForeignKey, JSON
 from database import Base
 
 
@@ -16,6 +16,6 @@ class Pontos_descarte(Base):
     nome          = Column(String(100), nullable=False)
     endereco      = Column(String(100), nullable=False)
     regiao_id     = Column(Integer, ForeignKey("regioes.id"), nullable=False)
-    tipos_aceitos = Column(String(100), nullable=False)
+    tipos_aceitos = Column(JSON, nullable=False)
     horario       = Column(String(100), nullable=False)
     contato       = Column(String(100), nullable=False)
