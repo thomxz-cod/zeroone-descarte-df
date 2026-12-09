@@ -1,12 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d9edff">
+  <title>Cadastrar ponto | Descarte Consciente DF</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/formulario.css">
 </head>
 <body>
-    
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-icon">♻</span><span><strong>DESCARTE</strong><small>CONSCIENTE DF</small></span></a>
+    <nav class="main-nav" id="mainNav"><a href="index.html">Início</a><a href="pontos.html">Pontos de coleta</a><a href="sobre.html">Sobre o projeto</a><a class="nav-cta active" href="cadastrar_ponto.html">+ Cadastrar ponto</a></nav>
+  </header>
+
+  <main class="form-page">
+    <div class="form-intro"><span class="eyebrow">GERENCIAMENTO DE LOCAIS</span><h1 id="formTitle">Cadastrar <span>novo ponto.</span></h1><p>Preencha as informações do local de coleta. Os campos marcados com * são obrigatórios.</p></div>
+    <form class="point-form" id="pointForm">
+      <div class="form-section-heading"><span class="form-step">01</span><div><strong>Informações do ponto</strong><small>Identificação e localização</small></div></div>
+      <label>Nome do estabelecimento *<input type="text" id="nome" name="nome" maxlength="100" placeholder="Ex.: Ecoponto Central" required></label>
+      <label>Endereço completo *<input type="text" id="endereco" name="endereco" maxlength="100" placeholder="Rua, número, bairro e cidade" required></label>
+      <label>Região administrativa *<select id="regiao_id" name="regiao_id" required><option value="">Selecione uma região</option></select></label>
+      <div class="form-section-heading second-heading"><span class="form-step">02</span><div><strong>Materiais e atendimento</strong><small>O que o local recebe e quando funciona</small></div></div>
+      <fieldset class="materials-field"><legend>Materiais aceitos * <small>Selecione todos os materiais confirmados pelo estabelecimento.</small></legend><div class="checkbox-grid" id="materialsOptions">
+        <label class="check-option"><input type="checkbox" value="pilhas"><span>Pilhas</span></label>
+        <label class="check-option"><input type="checkbox" value="baterias"><span>Baterias</span></label>
+        <label class="check-option"><input type="checkbox" value="celulares"><span>Celulares</span></label>
+        <label class="check-option"><input type="checkbox" value="computadores"><span>Computadores</span></label>
+        <label class="check-option"><input type="checkbox" value="placas"><span>Placas eletrônicas</span></label>
+        <label class="check-option"><input type="checkbox" value="eletrônicos"><span>Eletrônicos</span></label>
+        <label class="check-option"><input type="checkbox" value="cabos"><span>Cabos e fios</span></label>
+        <label class="check-option"><input type="checkbox" value="periféricos"><span>Periféricos</span></label>
+      </div></fieldset>
+      <label>Horário de funcionamento *<input type="text" id="horario" name="horario" maxlength="100" placeholder="Ex.: Segunda a sexta, das 8h às 17h" required></label>
+      <label>Contato *<input type="text" id="contato" name="contato" maxlength="100" placeholder="Telefone, e-mail ou site" required></label>
+      <div class="form-actions"><a class="pixel-button outline-button" href="pontos.html">CANCELAR</a><button class="pixel-button primary-button" type="submit" id="submitButton">SALVAR PONTO <span>→</span></button></div>
+      <p class="form-message" id="formMessage" role="status"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-icon">♻</span><span><strong>DESCARTE</strong><small>CONSCIENTE DF</small></span></a><p>Uma iniciativa de tecnologia e sustentabilidade no Distrito Federal.</p><small>© 2026 Descarte Consciente DF • Projeto acadêmico</small></footer>
+  <script src="js/config.js"></script><script src="js/cadastrar_ponto.js"></script><script src="js/menu.js"></script>
 </body>
 </html>

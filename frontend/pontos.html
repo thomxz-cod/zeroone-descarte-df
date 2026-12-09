@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d9edff">
+  <title>Pontos de coleta | Descarte Consciente DF</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pontos.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-icon">♻</span><span><strong>DESCARTE</strong><small>CONSCIENTE DF</small></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Início</a><a class="active" href="pontos.html">Pontos de coleta</a><a href="sobre.html">Sobre o projeto</a><a class="nav-cta" href="cadastrar_ponto.html">+ Cadastrar ponto</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-banner">
+      <span class="eyebrow">DIRETÓRIO DE COLETA • DF</span>
+      <h1>Encontre seu <span>ponto de coleta.</span></h1>
+      <p>Use os filtros para encontrar um local que receba o material que você precisa descartar.</p>
+      <div class="banner-decoration">⌖</div>
+    </section>
+
+    <section class="directory-section">
+      <div class="filter-panel">
+        <div class="filter-title"><span>▤</span><div><strong>Filtrar pontos</strong><small>Refine sua pesquisa</small></div></div>
+        <div class="filter-fields">
+          <label>Buscar material
+            <input id="materialFilter" type="search" placeholder="Ex.: baterias">
+          </label>
+          <label>Região administrativa
+            <select id="regionFilter"><option value="">Todas as regiões</option></select>
+          </label>
+          <button class="pixel-button primary-button" id="filterButton" type="button">FILTRAR</button>
+          <button class="reset-button" id="resetButton" type="button">Limpar filtros</button>
+        </div>
+      </div>
+
+      <div class="results-toolbar"><p id="resultCount">Carregando pontos...</p><a class="pixel-button outline-button" href="cadastrar_ponto.html">+ NOVO PONTO</a></div>
+      <div class="points-grid" id="pointsList"><div class="loading-card"><span class="loading-pixel"></span> Buscando pontos na API...</div></div>
+      <div class="empty-state hidden" id="emptyState"><span>☁</span><h2>Nenhum ponto encontrado</h2><p>Tente alterar os filtros ou limpar sua pesquisa.</p><button class="pixel-button primary-button" id="emptyReset" type="button">LIMPAR FILTROS</button></div>
+      <p class="api-feedback" id="apiFeedback" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-icon">♻</span><span><strong>DESCARTE</strong><small>CONSCIENTE DF</small></span></a><p>Uma iniciativa de tecnologia e sustentabilidade no Distrito Federal.</p><small>© 2026 Descarte Consciente DF • Projeto acadêmico</small></footer>
+  <script src="js/config.js"></script><script src="js/listar_pontos.js"></script><script src="js/menu.js"></script>
+</body>
+</html>

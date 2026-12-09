@@ -1,12 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d9edff">
+  <title>Descarte Consciente DF</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
-    
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Descarte Consciente DF - início">
+      <span class="brand-icon">♻</span>
+      <span><strong>DESCARTE</strong><small>CONSCIENTE DF</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="index.html">Início</a>
+      <a href="pontos.html">Pontos de coleta</a>
+      <a href="sobre.html">Sobre o projeto</a>
+      <a class="nav-cta" href="cadastrar_ponto.html">+ Cadastrar ponto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="status-dot"></span> GUIA DE DESCARTE • DISTRITO FEDERAL</span>
+        <h1>O destino certo para o seu <span>lixo eletrônico.</span></h1>
+        <p>Encontre pontos de coleta no DF e descubra onde descartar pilhas, baterias, celulares e outros eletrônicos com responsabilidade.</p>
+        <form class="hero-search" id="heroSearch">
+          <label class="sr-only" for="heroMaterial">Qual material você deseja descartar?</label>
+          <span class="search-icon">⌕</span>
+          <input id="heroMaterial" type="search" placeholder="Ex.: pilhas, celulares, baterias...">
+          <button class="pixel-button primary-button" type="submit">BUSCAR <span>→</span></button>
+        </form>
+        <div class="hero-hint"><span>✦</span> Pequenas atitudes ajudam a construir um futuro melhor.</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração pixel art de uma paisagem sustentável">
+        <div class="pixel-sun"></div>
+        <div class="pixel-cloud cloud-one"></div>
+        <div class="pixel-cloud cloud-two"></div>
+        <div class="pixel-hill hill-back"></div>
+        <div class="pixel-hill hill-front"></div>
+        <div class="pixel-tree tree-one"><i></i></div>
+        <div class="pixel-tree tree-two"><i></i></div>
+        <div class="pixel-recycle">♻</div>
+        <div class="art-label">RECICLE • REUTILIZE • PRESERVE</div>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Resumo dos pontos cadastrados">
+      <article class="stat-card">
+        <span class="stat-icon blue">⌖</span>
+        <div><strong id="statPoints">—</strong><span>Pontos cadastrados</span></div>
+      </article>
+      <article class="stat-card">
+        <span class="stat-icon green">▦</span>
+        <div><strong id="statRegions">—</strong><span>Regiões atendidas</span></div>
+      </article>
+      <article class="stat-card">
+        <span class="stat-icon yellow">♻</span>
+        <div><strong id="statMaterials">—</strong><span>Tipos de materiais</span></div>
+      </article>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading">
+        <div><span class="eyebrow">EXPLORE O DF</span><h2>Encontre um ponto perto de você</h2><p>Consulte os locais disponíveis e confira o que cada um recebe.</p></div>
+        <a class="text-link" href="pontos.html">Ver todos os pontos <span>→</span></a>
+      </div>
+      <div class="feature-grid" id="homePoints">
+        <div class="loading-card"><span class="loading-pixel"></span> Carregando pontos de coleta...</div>
+      </div>
+      <p class="api-feedback" id="homeFeedback" role="status"></p>
+    </section>
+
+    <section class="callout">
+      <div class="callout-icon">✿</div>
+      <div><span class="eyebrow">DESCARTE CONSCIENTE</span><h2>Eletrônico não é lixo comum.</h2><p>O descarte inadequado pode contaminar o solo e a água. Procure um ponto que receba especificamente o material que você deseja descartar.</p></div>
+      <a class="pixel-button dark-button" href="sobre.html">SAIBA MAIS <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-icon">♻</span><span><strong>DESCARTE</strong><small>CONSCIENTE DF</small></span></a>
+    <p>Uma iniciativa de tecnologia e sustentabilidade no Distrito Federal.</p>
+    <small>© 2026 Descarte Consciente DF • Projeto acadêmico</small>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/menu.js"></script>
 </body>
 </html>

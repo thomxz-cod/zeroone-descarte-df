@@ -1,0 +1,246 @@
+/* Página institucional / sobre o projeto */
+.about-page {
+  min-height: 65vh;
+  padding-bottom: 78px;
+}
+
+.about-banner {
+  margin-top: 34px;
+  background: linear-gradient(115deg, #d9edff 0%, #e9f4e6 100%);
+}
+
+.about-banner h1 {
+  max-width: 760px;
+}
+
+.about-banner p {
+  max-width: 650px;
+}
+
+.about-banner .banner-decoration {
+  color: rgba(76, 133, 85, .2);
+  font-size: 126px;
+}
+
+.about-content {
+  width: min(100% - 50px, 1080px);
+  margin: 58px auto 0;
+}
+
+.about-card {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 22px;
+  padding: 30px;
+  border: 2px solid var(--ink);
+  background: var(--white);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.about-card.reverse {
+  grid-template-columns: minmax(0, 1fr) 112px;
+  background: #f0f6e9;
+}
+
+.about-card.reverse .about-icon {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.about-card.reverse > div {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.about-icon {
+  width: 104px;
+  height: 104px;
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--ink);
+  background: var(--green);
+  box-shadow: 5px 5px 0 var(--ink);
+  color: var(--green-dark);
+  font-size: 54px;
+  line-height: 1;
+}
+
+.about-card:nth-child(2) .about-icon {
+  background: var(--sky);
+  color: var(--blue);
+}
+
+.about-card h2,
+.fact-panel h2,
+.sources-section h2,
+.about-cta h2 {
+  margin: 8px 0 10px;
+  font-size: clamp(22px, 3vw, 30px);
+  line-height: 1.2;
+}
+
+.about-card p,
+.sources-section > p,
+.about-cta p {
+  margin: 0;
+  color: #63736a;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.fact-panel {
+  position: relative;
+  overflow: hidden;
+  margin: 42px 0;
+  padding: 34px;
+  border: 3px solid var(--ink);
+  background: var(--sky);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.fact-panel::after {
+  content: "♻";
+  position: absolute;
+  right: 25px;
+  top: 10px;
+  color: rgba(55, 125, 169, .12);
+  font-size: 120px;
+  pointer-events: none;
+}
+
+.fact-panel > .eyebrow,
+.fact-panel > h2,
+.facts-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.facts-grid > div {
+  min-height: 170px;
+  padding: 21px;
+  border: 2px solid var(--ink);
+  background: rgba(255, 255, 255, .9);
+  box-shadow: 4px 4px 0 rgba(32, 53, 44, .85);
+}
+
+.facts-grid strong {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--blue);
+  font-family: var(--pixel);
+  font-size: clamp(18px, 2.5vw, 25px);
+  line-height: 1.5;
+}
+
+.facts-grid p {
+  margin: 0;
+  color: #63736a;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.sources-section {
+  padding: 10px 4px 0;
+}
+
+.sources-section h2 {
+  margin-top: 12px;
+}
+
+.sources-section ul {
+  display: grid;
+  gap: 11px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sources-section li {
+  position: relative;
+  padding: 13px 16px 13px 43px;
+  border-left: 4px solid var(--green);
+  background: #edf3e9;
+  color: #58675f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sources-section li::before {
+  content: "✓";
+  position: absolute;
+  left: 15px;
+  top: 12px;
+  color: var(--green-dark);
+  font-weight: 900;
+}
+
+.sources-section li strong {
+  color: var(--ink);
+}
+
+.about-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 48px;
+  padding: 28px 31px;
+  border: 3px solid var(--ink);
+  background: var(--green);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.about-cta h2 {
+  margin: 0 0 7px;
+}
+
+.about-cta p {
+  color: #49634f;
+}
+
+.about-cta .pixel-button {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 720px) {
+  .about-page { padding-bottom: 55px; }
+  .about-banner { margin-top: 20px; }
+  .about-content {
+    width: min(100% - 36px, 560px);
+    margin-top: 38px;
+  }
+  .about-card,
+  .about-card.reverse {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 22px;
+  }
+  .about-card.reverse .about-icon,
+  .about-card.reverse > div {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .about-icon {
+    width: 76px;
+    height: 76px;
+    font-size: 39px;
+  }
+  .fact-panel { padding: 24px 19px; margin: 32px 0; }
+  .facts-grid { grid-template-columns: 1fr; }
+  .facts-grid > div { min-height: 0; }
+  .about-cta {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 23px;
+  }
+  .about-cta .pixel-button { width: 100%; }
+}
