@@ -54,6 +54,13 @@ def listar_pontos(
         
     return pontos
 
+
+@router.get("/listar_regioes")
+def listar_regioes(db: Session = Depends(get_db)):
+    regioes = db.query(Regioes).order_by(Regioes.nome).all()
+    return regioes
+
+
 @router.get("/{pontos_id}")
 def buscar_pontos(pontos_id: int, db: Session = Depends(get_db)):
     return get_or_404(pontos_id, db)
