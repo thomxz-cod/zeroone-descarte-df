@@ -166,7 +166,7 @@
 
   function startSkid(now) {
     enter("skid", now);
-    vx = dir * cfg.speed * 1.6;
+    vx = -dir * cfg.speed * 1.6;
     stateUntil = now + 380;
     setSprite("skid");
   }

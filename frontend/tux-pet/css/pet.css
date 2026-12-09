@@ -20,6 +20,7 @@
   object-fit: contain;
   transform-origin: center 60%;
   pointer-events: none;
+  image-rendering: pixelated;
 }
 
 @media (prefers-reduced-motion: reduce) {
